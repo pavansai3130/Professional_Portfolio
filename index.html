@@ -1,0 +1,964 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Megha Pavan Sai Yeeli | Software Engineering & Machine Learning</title>
+
+    <meta name="description" content="Portfolio of Megha Pavan Sai Yeeli, Oregon State University computer science graduate student. Explore React, machine learning and AI projects.">
+
+    <meta name="theme-color" content="#0b1730">
+
+    <meta property="og:title" content="Megha Pavan Sai Yeeli | Portfolio">
+
+    <meta property="og:description" content="Software engineering and machine learning projects, experience and technical skills.">
+
+    <style>
+        :root {
+            --navy: #0b1730;
+            --blue: #3768d9;
+            --ink: #17233c;
+            --muted: #65718a;
+            --bg: #f5f7fb;
+            --line: #e2e8f2;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, Segoe UI, Arial, sans-serif;
+            color: var(--ink);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 24px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #fffefef2;
+            backdrop-filter: blur(12px);
+            z-index: 10;
+            border-bottom: 1px solid var(--line);
+        }
+
+        nav {
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 20px;
+        }
+
+        .logo {
+            font-weight: 800;
+            color: var(--navy);
+            font-size: 20px;
+        }
+
+        .logo span {
+            color: var(--blue);
+        }
+
+        .links {
+            display: flex;
+            gap: 25px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .links a:hover {
+            color: var(--blue);
+        }
+
+        .hero {
+            background: linear-gradient(
+                125deg,
+                #0b1730,
+                #182e56 75%,
+                #244c87
+            );
+            color: white;
+            padding: 112px 0 105px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero:after {
+            content: "";
+            position: absolute;
+            width: 430px;
+            height: 430px;
+            border: 1px solid #ffffff24;
+            border-radius: 50%;
+            right: -60px;
+            top: -100px;
+            box-shadow:
+                0 0 0 65px #ffffff08,
+                0 0 0 130px #ffffff05;
+        }
+
+        .hero .wrap {
+            position: relative;
+            z-index: 1;
+        }
+
+        .eyebrow {
+            color: #a9c4ff;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 66px);
+            line-height: 1.12;
+            margin: 18px 0 12px;
+            max-width: 800px;
+        }
+
+        .hero h1 span {
+            color: #95b8ff;
+        }
+
+        .hero p {
+            color: #d2dcf0;
+            max-width: 660px;
+            font-size: 18px;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-top: 28px;
+        }
+
+        .btn {
+            padding: 12px 22px;
+            border-radius: 9px;
+            font-weight: 700;
+            font-size: 14px;
+            display: inline-block;
+            background: #fff;
+            color: #172e58;
+        }
+
+        .btn.primary {
+            background: #477df1;
+            color: white;
+        }
+
+        .btn.outline {
+            border: 1px solid #9bb4de;
+            background: transparent;
+            color: white;
+        }
+
+        section {
+            padding: 74px 0;
+        }
+
+        .section-kicker {
+            color: var(--blue);
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            font-size: 33px;
+            margin: 7px 0 16px;
+            color: var(--navy);
+        }
+
+        .section-intro {
+            max-width: 750px;
+            color: var(--muted);
+            margin: 0 0 27px;
+        }
+
+        .about {
+            background: white;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .about p {
+            color: #526078;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .stat {
+            padding: 22px;
+            background: var(--bg);
+            border: 1px solid var(--line);
+            border-radius: 13px;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 24px;
+            color: var(--blue);
+        }
+
+        .stat small {
+            color: var(--muted);
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .chip {
+            background: #e9effc;
+            color: #2b4d92;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+            .project {
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px #162e5910;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+    }
+
+        .visual {
+            height: 175px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .visual svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .project-body {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .project h3 {
+            margin: 0 0 10px;
+            color: var(--navy);
+            font-size: 20px;
+        }
+
+        .project p {
+            font-size: 14px;
+            color: var(--muted);
+            flex: 1;
+        }
+
+        .tags {
+            font-size: 12px;
+            color: #3a63b1;
+            font-weight: 700;
+            margin: 12px 0;
+        }
+
+        .project a {
+            font-weight: 800;
+            color: var(--blue);
+            font-size: 14px;
+        }
+
+        .experience {
+            background: white;
+        }
+
+        .experience-card {
+            border-left: 4px solid var(--blue);
+            padding: 12px 0 12px 24px;
+        }
+
+        .experience-card h3 {
+            margin: 0;
+        }
+
+        .experience-card .date {
+            color: var(--blue);
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        .experience-card p {
+            color: var(--muted);
+            max-width: 780px;
+        }
+
+        .contact {
+            background: #0b1730;
+            color: white;
+            text-align: center;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact p {
+            color: #c5d1e7;
+        }
+
+        .contact .actions {
+            justify-content: center;
+        }
+
+        footer {
+            background: #081126;
+            color: #9aaccd;
+            padding: 24px 0;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        @media (max-width: 800px) {
+            .links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 75px 0;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            nav {
+                height: auto;
+                padding: 16px 0;
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .links {
+                flex-wrap: wrap;
+            }
+
+            .stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+        }
+
+        .secondary-link {
+            display: block;
+            margin: 0 0 7px;
+        }
+
+        .links a:focus-visible,
+        .btn:focus-visible,
+        .project a:focus-visible {
+            outline: 3px solid #7ca6ff;
+            outline-offset: 4px;
+        }
+
+        .project a:hover {
+            text-decoration: underline;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            transition: transform .18s;
+        }
+
+        .project:hover {
+            box-shadow: 0 15px 36px #162e5920;
+            transform: translateY(-3px);
+            transition: transform .18s, box-shadow .18s;
+        }
+
+        section[id] {
+            scroll-margin-top: 85px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *:before,
+            *:after {
+                transition: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="wrap">
+            <div class="links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="home" class="hero">
+            <div class="wrap">
+
+                <div class="eyebrow">
+                    Computer Science Graduate Student · Oregon State University
+                </div>
+
+                <h1>Hi, I'm <span>Megha Pavan Sai Yeeli.</span></h1>
+
+                <p>
+                    I enjoy building useful software and exploring how artificial
+                    intelligence and machine learning can solve real-world problems.
+                </p>
+
+                <div class="actions">
+
+                    <a class="btn primary" href="projects.html">
+                        Explore My Projects
+                    </a>
+
+                    <a class="btn outline"
+                       href="https://github.com/pavansai3130"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View GitHub ↗
+                    </a>
+
+                    <a class="btn outline"
+                       href="assets/Megha_Pavan_Sai_Resume.pdf"
+                       download>
+                        Download Resume ↓
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <section id="about" class="about">
+
+            <div class="wrap about-grid">
+
+                <div>
+
+                    <div class="section-kicker">
+                        About me
+                    </div>
+
+                    <h2 class="section-title">
+                        Curious about code. Driven by impact.
+                    </h2>
+
+                    <p>
+                        I am a coding enthusiast currently pursuing my Master of
+                        Engineering in Computer Science at Oregon State University.
+                        I have hands-on experience in React.js web development and
+                        machine learning projects.
+                    </p>
+
+                    <p>
+                        My ambition is to become a Machine Learning Engineer,
+                        using my technical skills to create intelligent and
+                        innovative solutions.
+                    </p>
+
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <strong>3</strong>
+                        <small>Featured projects</small>
+                    </div>
+
+                    <div class="stat">
+                        <strong>React.js</strong>
+                        <small>Web development</small>
+                    </div>
+
+                    <div class="stat">
+                        <strong>AI / ML</strong>
+                        <small>Career focus</small>
+                    </div>
+
+                    <div class="stat">
+                        <strong>OSU</strong>
+                        <small>MEng Computer Science</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="skills" aria-label="Technical skills">
+
+            <div class="wrap">
+
+                <div class="section-kicker">
+                    Technical toolkit
+                </div>
+
+                <h2 class="section-title">
+                    Skills & technologies
+                </h2>
+
+                <p class="section-intro">
+                    Languages, frameworks, and tools I have used in academic
+                    and professional projects.
+                </p>
+
+                <div class="chips">
+
+                    <span class="chip">Python</span>
+                    <span class="chip">Java</span>
+                    <span class="chip">C++</span>
+                    <span class="chip">JavaScript</span>
+                    <span class="chip">React.js</span>
+                    <span class="chip">HTML & CSS</span>
+                    <span class="chip">TensorFlow</span>
+                    <span class="chip">PyTorch</span>
+                    <span class="chip">Scikit-learn</span>
+                    <span class="chip">SQL</span>
+                    <span class="chip">Git & GitHub</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="projects">
+
+            <div class="wrap">
+
+                <div class="section-kicker">
+                    Selected work
+                </div>
+
+                <h2 class="section-title">
+                    Featured projects
+                </h2>
+
+                <p class="section-intro">
+                    Three projects showing my interests in software engineering,
+                    deep learning, and accessible AI applications.
+                </p>
+
+                <div class="project-grid">
+
+                    <article class="project" onclick="if (!event.target.closest('a')) window.location.href='projects.html#results-2024'">
+
+                        <div class="visual" style="background: #e7efff">
+
+                            <img
+                                src="assets/results-screenshot-1.png"
+                                alt="Actual Results 2024 election dashboard"
+                                style="
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: contain;
+                                    display: block;
+                                "
+                            >
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>Results 2024</h3>
+
+                            <p>
+                                An interactive Indian election results website
+                                featuring maps, charts, and candidate statistics.
+                                I focused on frontend development during my
+                                internship at Gradious Technology.
+                            </p>
+
+                            <div class="tags">
+                                React.js · HTML · CSS · Data visualization
+                            </div>
+
+                            <!-- <a class="secondary-link"
+                               href="https://results2024.in"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Visit live website ↗
+                            </a> -->
+
+                            <a href="https://github.com/pavansai3130/Results2024"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View project code ↗
+                            </a>
+
+                            <a class="secondary-link"
+                               href="projects.html#results-2024">
+                                Read project details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="project" onclick="if (!event.target.closest('a')) window.location.href='projects.html#face-synthesis'">
+
+                        <div class="visual" style="background: #e7eafa">
+
+                            <svg
+                                viewBox="0 0 320 175"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+
+                                <defs>
+                                    <linearGradient id="g" x1="0" x2="1">
+
+                                        <stop stop-color="#7a90d8"/>
+
+                                        <stop
+                                            offset="1"
+                                            stop-color="#374d99"
+                                        />
+
+                                    </linearGradient>
+                                </defs>
+
+                                <circle
+                                    cx="160"
+                                    cy="83"
+                                    r="58"
+                                    fill="#d5dcf6"
+                                />
+
+                                <path
+                                    d="M160 44c-21 0-34 18-34 38 0 12 4 18 9 24l-5 22h60l-5-22c6-7 9-14 9-24 0-20-13-38-34-38Z"
+                                    fill="url(#g)"
+                                />
+
+                                <path
+                                    d="M135 104q25 19 50 0"
+                                    stroke="#b7c8ff"
+                                    stroke-width="3"
+                                    fill="none"
+                                />
+
+                                <path
+                                    d="M31 84h12m8-15v30m9-41v52m9-34v16m9-25v35m164-18h12m8-15v30m9-41v52m9-34v16m9-25v35"
+                                    stroke="#5d77c7"
+                                    stroke-width="4"
+                                    stroke-linecap="round"
+                                />
+
+                            </svg>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>Face Image Synthesis Using CGAN</h3>
+
+                            <p>
+                                A deep learning project exploring facial image
+                                synthesis from speech using Conditional GANs
+                                and audio features. I contributed to data
+                                collection and model training.
+                            </p>
+
+                            <div class="tags">
+                                Deep Learning · CGAN · MFCC
+                            </div>
+
+                            <a href="https://github.com/pavansai3130/Face_Synthesis"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View project code ↗
+                            </a>
+
+                            <a class="secondary-link"
+                               href="projects.html#face-synthesis">
+                                Read project details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="project" onclick="if (!event.target.closest('a')) window.location.href='projects.html#translator'">
+
+                        <div class="visual" style="background: #e6f3f4">
+
+                            <svg
+                                viewBox="0 0 320 175"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+
+                                <rect
+                                    x="46"
+                                    y="31"
+                                    width="100"
+                                    height="98"
+                                    rx="12"
+                                    fill="#fff"
+                                    stroke="#9dcdd0"
+                                    stroke-width="2"
+                                />
+
+                                <rect
+                                    x="173"
+                                    y="45"
+                                    width="101"
+                                    height="98"
+                                    rx="12"
+                                    fill="#fff"
+                                    stroke="#9dcdd0"
+                                    stroke-width="2"
+                                />
+
+                                <text x="96"
+                                      y="91"
+                                      font-size="36"
+                                      text-anchor="middle"
+                                      font-family="Arial"
+                                      font-weight="bold"
+                                      fill="#237c8b">A</text>
+
+                                <text x="224"
+                                      y="104"
+                                      font-size="32"
+                                      text-anchor="middle"
+                                      font-family="Arial"
+                                      font-weight="bold"
+                                      fill="#237c8b">文</text>
+
+                                <path
+                                    d="M147 81h26m-8-8 8 8-8 8"
+                                    stroke="#237c8b"
+                                    stroke-width="4"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    fill="none"
+                                />
+
+                                <path
+                                    d="M64 112h65M191 125h65"
+                                    stroke="#c1dfe2"
+                                    stroke-width="5"
+                                    stroke-linecap="round"
+                                />
+
+                            </svg>
+
+                        </div>
+
+                        <div class="project-body">
+
+                            <h3>Offline Language Translator</h3>
+
+                            <p>
+                                An offline translation application combining
+                                MarianMT, Vosk speech recognition, and Pyttsx3
+                                text-to-speech for communication without
+                                internet access.
+                            </p>
+
+                            <div class="tags">
+                                Python · MarianMT · Vosk · Pyttsx3
+                            </div>
+
+                            <a href="mailto:pavansai071@gmail.com?subject=Offline%20Language%20Translator%20Project">
+                                Ask about this project ↗
+                            </a>
+
+                            <a class="secondary-link"
+                               href="projects.html#translator">
+                                Read project details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="actions">
+
+                    <a class="btn primary" href="projects.html">
+                        View all projects →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="experience" class="experience">
+
+            <div class="wrap">
+
+                <div class="section-kicker">
+                    Professional experience
+                </div>
+
+                <h2 class="section-title">
+                    Where I've applied my skills
+                </h2>
+
+                <div class="experience-card">
+
+                    <div class="date">
+                        May 2024 – June 2024
+                    </div>
+
+                    <h3>
+                        Full Stack Developer Intern · Gradious Technology
+                    </h3>
+
+                    <p>
+                        Worked on the Results 2024 election visualization
+                        website, developing responsive frontend interfaces
+                        and interactive maps covering 28 Indian states
+                        and 543 constituencies.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="contact">
+
+            <div class="wrap">
+
+                <div class="section-kicker">
+                    Let's connect
+                </div>
+
+                <h2 class="section-title">
+                    Interested in working together?
+                </h2>
+
+                <p>
+                    I'm interested in opportunities in machine learning
+                    and software engineering.
+                </p>
+
+                <div class="actions">
+
+                    <a class="btn primary"
+                       href="mailto:pavansai071@gmail.com">
+                        Email Me
+                    </a>
+
+                    <a class="btn outline"
+                       href="https://github.com/pavansai3130"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub Profile ↗
+                    </a>
+
+                    <a class="btn outline"
+                    href="https://www.linkedin.com/in/megha-pavan-sai-yeeli-3953b9239/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        View LinkedIn ↗
+                    </a>
+                    <a class="btn outline"
+                       href="assets/Megha_Pavan_Sai_Resume.pdf"
+                       download>
+                        Download Resume ↓
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Megha Pavan Sai Yeeli · Built with care
+    </footer>
+
+</body>
+
+</html>
