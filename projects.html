@@ -1,4 +1,866 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Projects | Megha Pavan Sai Yeeli</title><style>
-:root{--navy:#0b1730;--blue:#3768d9;--ink:#17233c;--muted:#65718a;--bg:#f5f7fb;--line:#e2e8f2}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{max-width:1100px;margin:auto;padding:0 24px}header{position:sticky;top:0;background:#fffefef2;backdrop-filter:blur(12px);z-index:10;border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:flex-end;gap:20px}.logo{font-weight:800;color:var(--navy);font-size:20px}.logo span{color:var(--blue)}.links{display:flex;gap:25px;font-size:14px;font-weight:600}.links a:hover{color:var(--blue)}.hero{background:linear-gradient(125deg,#0b1730,#182e56 75%,#244c87);color:white;padding:112px 0 105px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff24;border-radius:50%;right:-60px;top:-100px;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05}.hero .wrap{position:relative;z-index:1}.eyebrow{color:#a9c4ff;letter-spacing:2px;font-size:13px;font-weight:700;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.12;margin:18px 0 12px;max-width:800px}.hero h1 span{color:#95b8ff}.hero p{color:#d2dcf0;max-width:660px;font-size:18px}.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}.btn{padding:12px 22px;border-radius:9px;font-weight:700;font-size:14px;display:inline-block;background:#fff;color:#172e58}.btn.primary{background:#477df1;color:white}.btn.outline{border:1px solid #9bb4de;background:transparent;color:white}section{padding:74px 0}.section-kicker{color:var(--blue);font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:2px}.section-title{font-size:33px;margin:7px 0 16px;color:var(--navy)}.section-intro{max-width:750px;color:var(--muted);margin:0 0 27px}.about{background:white}.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:start}.about p{color:#526078}.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{padding:22px;background:var(--bg);border:1px solid var(--line);border-radius:13px}.stat strong{display:block;font-size:24px;color:var(--blue)}.stat small{color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{background:#e9effc;color:#2b4d92;padding:8px 14px;border-radius:8px;font-size:13px;font-weight:700}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.project{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 25px #162e5910;display:flex;flex-direction:column}.visual{height:175px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.visual svg{width:100%;height:100%}.project-body{padding:24px;display:flex;flex-direction:column;flex:1}.project h3{margin:0 0 10px;color:var(--navy);font-size:20px}.project p{font-size:14px;color:var(--muted);flex:1}.tags{font-size:12px;color:#3a63b1;font-weight:700;margin:12px 0}.project a{font-weight:800;color:var(--blue);font-size:14px}.experience{background:white}.experience-card{border-left:4px solid var(--blue);padding:12px 0 12px 24px}.experience-card h3{margin:0}.experience-card .date{color:var(--blue);font-weight:700;font-size:13px}.experience-card p{color:var(--muted);max-width:780px}.contact{background:#0b1730;color:white;text-align:center}.contact .section-title{color:white}.contact p{color:#c5d1e7}.contact .actions{justify-content:center}footer{background:#081126;color:#9aaccd;padding:24px 0;text-align:center;font-size:13px}@media(max-width:800px){.links{gap:12px;font-size:12px}.about-grid{grid-template-columns:1fr;gap:20px}.project-grid{grid-template-columns:1fr}.hero{padding:75px 0}.hero p{font-size:16px}}@media(max-width:520px){nav{height:auto;padding:16px 0;align-items:flex-start;flex-direction:column}.links{flex-wrap:wrap}.stats{grid-template-columns:1fr 1fr}section{padding:55px 0}}
-.secondary-link{display:block;margin:0 0 7px}.links a:focus-visible,.btn:focus-visible,.project a:focus-visible{outline:3px solid #7ca6ff;outline-offset:4px}.project a:hover{text-decoration:underline}.btn:hover{transform:translateY(-2px);transition:transform .18s}.project:hover{box-shadow:0 15px 36px #162e5920;transform:translateY(-3px);transition:transform .18s,box-shadow .18s}section[id]{scroll-margin-top:85px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-article.detail{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,42px);margin:28px 0;scroll-margin-top:110px}.detail h2{font-size:clamp(23px,4vw,32px);line-height:1.25;color:var(--navy)}.detail h3{font-size:17px;margin-bottom:4px}.detail p{color:#526078}.workflow{background:#e9effc;border-radius:10px;padding:20px;font-weight:600;color:#244a91}.detail a{color:#244a91;text-decoration:underline}.skip{position:absolute;left:12px;top:-100px;background:white;padding:10px;z-index:100}.skip:focus{top:8px}a:focus-visible{outline:3px solid #3768d9;outline-offset:4px}.jump{display:flex;gap:15px;flex-wrap:wrap;margin-top:20px}.jump a{color:#244a91;text-decoration:underline}.hero{padding:65px 0}.hero h1{font-size:clamp(36px,5vw,54px)}.project-image{width:100%;height:auto;display:block;border-radius:12px;margin-top:18px}figure{margin:22px 0}figcaption{font-size:13px;color:#526078;margin-top:7px}.screenshot-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}.screenshot-gallery figure{margin:0 0 16px}.project-image{border:1px solid #dce3ef}</style></head><body><a class="skip" href="#main">Skip to content</a><header><nav class="wrap"><div class="links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="projects.html" aria-current="page">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></div></nav></header><main id="main"><div class="hero"><div class="wrap"><div class="eyebrow">Selected work</div><h1>My Projects</h1><p>A closer look at the problems, technologies, contributions and outcomes behind my work in software development and machine learning.</p></div></div><div class="wrap"><nav class="jump" aria-label="Jump to project"><a href="#results-2024">Results 2024</a><a href="#face-synthesis">Face Image Synthesis Using CGAN</a><a href="#translator">Offline Language Translator Using Machine Learning</a></nav><article class="detail" id="results-2024"><div class="section-kicker">01 · Internship project</div><h2>Results 2024 – Election Results Visualization</h2><div class="tags">React.js · HTML · CSS · Data visualization</div><figure><a href="assets/results-screenshot-1.png" target="_blank" rel="noopener"><img class="project-image" src="assets/results-screenshot-1.png" alt="India map, parliamentary seat distribution and party results" width="1920" height="1080" loading="lazy"></a><figcaption>National election dashboard — actual project screenshot. Select image to enlarge.</figcaption></figure><h3>Project overview</h3><p>Election results can be difficult to explore when information is spread across tables. Our project brought the 2024 Indian election results, voting patterns and candidate statistics into an interactive web application.</p><h3>My contribution</h3><p>I led frontend development during my internship at Gradious Technology, developing responsive interfaces and interactive maps.</p><h3>Technical workflow</h3><div class="workflow">Election data → Interactive maps and charts → User exploration</div><h3>Outcome and skills gained</h3><p>The application covered 28 Indian states and 543 constituencies. This experience strengthened my frontend development, data visualization and responsive design skills.</p><h3>Project screenshot gallery</h3><div class="screenshot-gallery"><figure><a href="assets/results-screenshot-2.png" target="_blank" rel="noopener"><img class="project-image" src="assets/results-screenshot-2.png" alt="State results table and candidate cards with vote totals" width="1920" height="1080" loading="lazy"></a><figcaption>State-wise results and candidate statistics — actual project screenshot. Select image to enlarge.</figcaption></figure><figure><a href="assets/results-screenshot-3.png" target="_blank" rel="noopener"><img class="project-image" src="assets/results-screenshot-3.png" alt="Candidate comparisons and high and low winning margin tables" width="1920" height="1080" loading="lazy"></a><figcaption>Constituency comparisons and winning margins — actual project screenshot. Select image to enlarge.</figcaption></figure><figure><a href="assets/results-screenshot-4.png" target="_blank" rel="noopener"><img class="project-image" src="assets/results-screenshot-4.png" alt="Madhya Pradesh constituency map, seat totals and vote-share charts" width="1920" height="1080" loading="lazy"></a><figcaption>State-level election analysis — actual project screenshot. Select image to enlarge.</figcaption></figure></div><a href="https://github.com/pavansai3130/Results2024">Explore Results 2024 on GitHub</a></article><article class="detail" id="face-synthesis"><div class="section-kicker">02 · Undergraduate major project</div><h2>Face Image Synthesis Using CGAN</h2><div class="tags">Python · Deep learning · Conditional GAN · MFCC</div><figure><img class="project-image" src="assets/face-synthesis.svg" alt="Speech waveform, conditional GAN and synthetic face illustration" width="900" height="330"><figcaption>Concept illustration — not an actual project screenshot.</figcaption></figure><h3>Project overview</h3><p>Our team explored whether a deep learning model could generate a plausible facial image conditioned on a speech recording. The goal was to study voice–face correlations, not to identify a person reliably from their voice.</p><h3>My contribution</h3><p>I contributed to the team’s data collection and model training, as described in my portfolio plan.</p><h3>Technical workflow</h3><div class="workflow">Speech recording → MFCC feature extraction → Conditional generator → Synthetic face</div><h3>Outcome and skills gained</h3><p>We used VoxCeleb speech and face data and adversarial training with a generator and discriminator. The project helped me understand audio preprocessing, neural networks and generative modeling. Generated faces are estimates, not verified portraits.</p><a href="https://github.com/pavansai3130/Face_Synthesis">Explore Face Image Synthesis Using CGAN on GitHub</a></article><article class="detail" id="translator"><div class="section-kicker">03 · Undergraduate mini project</div><h2>Offline Language Translator Using Machine Learning</h2><div class="tags">Python · MarianMT · Vosk · Pyttsx3 · Tkinter</div><figure><img class="project-image" src="assets/translator.svg" alt="Speech input, offline translation and spoken output illustration" width="900" height="330"><figcaption>Concept illustration — not an actual project screenshot.</figcaption></figure><h3>Project overview</h3><p>Our team developed an integrated translation application for situations where internet connectivity is limited or unavailable.</p><h3>My contribution</h3><p>I worked as part of the team developing the offline translation application. The project combined pretrained models and a desktop interface.</p><h3>Technical workflow</h3><div class="workflow">Text or English speech → Vosk (for speech) → MarianMT → Translated text → Pyttsx3 audio</div><h3>Outcome and skills gained</h3><p>The application supports English-to-Spanish and English-to-French translation using locally stored models. It integrates voice input, text translation and spoken output in a Tkinter interface. This project strengthened my understanding of integrating machine learning components into a practical application.</p><a href="mailto:pavansai071@gmail.com?subject=Offline%20Translator">Contact me about the translator project</a></article><p><a href="index.html">← Back to homepage</a></p></div></main><footer>© 2026 Megha Pavan Sai Yeeli</footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Projects | Megha Pavan Sai Yeeli</title>
+    <style>
+      :root {
+        --navy: #0b1730;
+        --blue: #3768d9;
+        --ink: #17233c;
+        --muted: #65718a;
+        --bg: #f5f7fb;
+        --line: #e2e8f2;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Inter,
+          Segoe UI,
+          Arial,
+          sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.6;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        background: #fffefef2;
+        backdrop-filter: blur(12px);
+        z-index: 10;
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 20px;
+      }
+      .logo {
+        font-weight: 800;
+        color: var(--navy);
+        font-size: 20px;
+      }
+      .logo span {
+        color: var(--blue);
+      }
+      .links {
+        display: flex;
+        gap: 25px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .links a:hover {
+        color: var(--blue);
+      }
+      .hero {
+        background: linear-gradient(125deg, #0b1730, #182e56 75%, #244c87);
+        color: white;
+        padding: 112px 0 105px;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero:after {
+        content: "";
+        position: absolute;
+        width: 430px;
+        height: 430px;
+        border: 1px solid #ffffff24;
+        border-radius: 50%;
+        right: -60px;
+        top: -100px;
+        box-shadow:
+          0 0 0 65px #ffffff08,
+          0 0 0 130px #ffffff05;
+      }
+      .hero .wrap {
+        position: relative;
+        z-index: 1;
+      }
+      .eyebrow {
+        color: #a9c4ff;
+        letter-spacing: 2px;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+      .hero h1 {
+        font-size: clamp(38px, 6vw, 66px);
+        line-height: 1.12;
+        margin: 18px 0 12px;
+        max-width: 800px;
+      }
+      .hero h1 span {
+        color: #95b8ff;
+      }
+      .hero p {
+        color: #d2dcf0;
+        max-width: 660px;
+        font-size: 18px;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 13px;
+        margin-top: 28px;
+      }
+      .btn {
+        padding: 12px 22px;
+        border-radius: 9px;
+        font-weight: 700;
+        font-size: 14px;
+        display: inline-block;
+        background: #fff;
+        color: #172e58;
+      }
+      .btn.primary {
+        background: #477df1;
+        color: white;
+      }
+      .btn.outline {
+        border: 1px solid #9bb4de;
+        background: transparent;
+        color: white;
+      }
+      section {
+        padding: 74px 0;
+      }
+      .section-kicker {
+        color: var(--blue);
+        font-weight: 800;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 2px;
+      }
+      .section-title {
+        font-size: 33px;
+        margin: 7px 0 16px;
+        color: var(--navy);
+      }
+      .section-intro {
+        max-width: 750px;
+        color: var(--muted);
+        margin: 0 0 27px;
+      }
+      .about {
+        background: white;
+      }
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        gap: 60px;
+        align-items: start;
+      }
+      .about p {
+        color: #526078;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .stat {
+        padding: 22px;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 13px;
+      }
+      .stat strong {
+        display: block;
+        font-size: 24px;
+        color: var(--blue);
+      }
+      .stat small {
+        color: var(--muted);
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .chip {
+        background: #e9effc;
+        color: #2b4d92;
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+      .project {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 25px #162e5910;
+        display: flex;
+        flex-direction: column;
+      }
+      .visual {
+        height: 175px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .visual svg {
+        width: 100%;
+        height: 100%;
+      }
+      .project-body {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .project h3 {
+        margin: 0 0 10px;
+        color: var(--navy);
+        font-size: 20px;
+      }
+      .project p {
+        font-size: 14px;
+        color: var(--muted);
+        flex: 1;
+      }
+      .tags {
+        font-size: 12px;
+        color: #3a63b1;
+        font-weight: 700;
+        margin: 12px 0;
+      }
+      .project a {
+        font-weight: 800;
+        color: var(--blue);
+        font-size: 14px;
+      }
+      .experience {
+        background: white;
+      }
+      .experience-card {
+        border-left: 4px solid var(--blue);
+        padding: 12px 0 12px 24px;
+      }
+      .experience-card h3 {
+        margin: 0;
+      }
+      .experience-card .date {
+        color: var(--blue);
+        font-weight: 700;
+        font-size: 13px;
+      }
+      .experience-card p {
+        color: var(--muted);
+        max-width: 780px;
+      }
+      .contact {
+        background: #0b1730;
+        color: white;
+        text-align: center;
+      }
+      .contact .section-title {
+        color: white;
+      }
+      .contact p {
+        color: #c5d1e7;
+      }
+      .contact .actions {
+        justify-content: center;
+      }
+      footer {
+        background: #081126;
+        color: #9aaccd;
+        padding: 24px 0;
+        text-align: center;
+        font-size: 13px;
+      }
+      @media (max-width: 800px) {
+        .links {
+          gap: 12px;
+          font-size: 12px;
+        }
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+        .project-grid {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 75px 0;
+        }
+        .hero p {
+          font-size: 16px;
+        }
+      }
+      @media (max-width: 520px) {
+        nav {
+          height: auto;
+          padding: 16px 0;
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .links {
+          flex-wrap: wrap;
+        }
+        .stats {
+          grid-template-columns: 1fr 1fr;
+        }
+        section {
+          padding: 55px 0;
+        }
+      }
+      .secondary-link {
+        display: block;
+        margin: 0 0 7px;
+      }
+      .links a:focus-visible,
+      .btn:focus-visible,
+      .project a:focus-visible {
+        outline: 3px solid #7ca6ff;
+        outline-offset: 4px;
+      }
+      .project a:hover {
+        text-decoration: underline;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        transition: transform 0.18s;
+      }
+      .project:hover {
+        box-shadow: 0 15px 36px #162e5920;
+        transform: translateY(-3px);
+        transition:
+          transform 0.18s,
+          box-shadow 0.18s;
+      }
+      section[id] {
+        scroll-margin-top: 85px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *:before,
+        *:after {
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+      article.detail {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: clamp(20px, 4vw, 42px);
+        margin: 28px 0;
+        scroll-margin-top: 110px;
+      }
+      .detail h2 {
+        font-size: clamp(23px, 4vw, 32px);
+        line-height: 1.25;
+        color: var(--navy);
+      }
+      .detail h3 {
+        font-size: 17px;
+        margin-bottom: 4px;
+      }
+      .detail p {
+        color: #526078;
+      }
+      .workflow {
+        background: #e9effc;
+        border-radius: 10px;
+        padding: 20px;
+        font-weight: 600;
+        color: #244a91;
+      }
+      .detail a {
+        color: #244a91;
+        text-decoration: underline;
+      }
+      .skip {
+        position: absolute;
+        left: 12px;
+        top: -100px;
+        background: white;
+        padding: 10px;
+        z-index: 100;
+      }
+      .skip:focus {
+        top: 8px;
+      }
+      a:focus-visible {
+        outline: 3px solid #3768d9;
+        outline-offset: 4px;
+      }
+      .jump {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+      }
+      .jump a {
+        color: #244a91;
+        text-decoration: underline;
+      }
+      .hero {
+        padding: 65px 0;
+      }
+      .hero h1 {
+        font-size: clamp(36px, 5vw, 54px);
+      }
+      .project-image {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 12px;
+        margin-top: 18px;
+      }
+      figure {
+        margin: 22px 0;
+      }
+      figcaption {
+        font-size: 13px;
+        color: #526078;
+        margin-top: 7px;
+      }
+      .screenshot-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+        gap: 18px;
+      }
+      .screenshot-gallery figure {
+        margin: 0 0 16px;
+      }
+      .project-image {
+        border: 1px solid #dce3ef;
+      }
+      /* Mobile hamburger menu */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--navy);
+    font-size: 30px;
+    cursor: pointer;
+    width: 44px;
+    height: 44px;
+    line-height: 1;
+}
+
+.menu-toggle:focus-visible {
+    outline: 3px solid var(--blue);
+    border-radius: 5px;
+}
+
+@media (max-width: 800px) {
+
+    header nav {
+        position: relative;
+        height: 65px;
+        padding: 0 24px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header .links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 0;
+        padding: 10px 24px;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 8px 20px #00000015;
+    }
+
+    header .links.active {
+        display: flex;
+    }
+
+    header .links a {
+        padding: 14px 0;
+        font-size: 16px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    header .links a:last-child {
+        border-bottom: none;
+    }
+}
+/* Project navigation boxes */
+
+.jump {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    height: auto;
+    padding: 0;
+    margin: 30px 0;
+    align-items: stretch;
+}
+
+.jump a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: var(--navy);
+    padding: 24px 18px;
+    border: 1px solid #dce4f2;
+    border-radius: 12px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px #162e5910;
+    transition: all 0.25s ease;
+}
+
+.jump a:hover,
+.jump a:focus-visible {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #162e5930;
+}
+
+.jump a:active {
+    transform: scale(0.98);
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 800px) {
+    .jump {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .jump a {
+        padding: 18px;
+    }
+}
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+<header>
+    <nav class="wrap">
+
+        <button
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+            ☰
+        </button>
+
+        <div class="links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="index.html#experience">Experience</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+    </nav>
+</header>
+    <main id="main">
+      <div class="hero">
+        <div class="wrap">
+          <div class="eyebrow">Selected work</div>
+          <h1>My Projects</h1>
+          <p>
+            A closer look at the problems, technologies, contributions and
+            outcomes behind my work in software development and machine
+            learning.
+          </p>
+        </div>
+      </div>
+      <div class="wrap">
+        <nav class="jump" aria-label="Jump to project">
+          <a href="#results-2024">Results 2024</a
+          ><a href="#face-synthesis">Face Image Synthesis Using CGAN</a
+          ><a href="#translator"
+            >Offline Language Translator Using Machine Learning</a
+          >
+        </nav>
+        <article class="detail" id="results-2024">
+          <div class="section-kicker">01 · Internship project</div>
+          <h2>Results 2024 – Election Results Visualization</h2>
+          <div class="tags">React.js · HTML · CSS · Data visualization</div>
+          <figure>
+            <a
+              href="assets/results-screenshot-1.png"
+              target="_blank"
+              rel="noopener"
+              ><img
+                class="project-image"
+                src="assets/results-screenshot-1.png"
+                alt="India map, parliamentary seat distribution and party results"
+                width="1920"
+                height="1080"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              National election dashboard — actual project screenshot. Select
+              image to enlarge.
+            </figcaption>
+          </figure>
+          <h3>Project overview</h3>
+          <p>
+            Election results can be difficult to explore when information is
+            spread across tables. Our project brought the 2024 Indian election
+            results, voting patterns and candidate statistics into an
+            interactive web application.
+          </p>
+          <h3>My contribution</h3>
+          <p>
+            I led frontend development during my internship at Gradious
+            Technology, developing responsive interfaces and interactive maps.
+          </p>
+          <h3>Technical workflow</h3>
+          <div class="workflow">
+            Election data → Interactive maps and charts → User exploration
+          </div>
+          <h3>Outcome and skills gained</h3>
+          <p>
+            The application covered 28 Indian states and 543 constituencies.
+            This experience strengthened my frontend development, data
+            visualization and responsive design skills.
+          </p>
+          <h3>Project screenshot gallery</h3>
+          <div class="screenshot-gallery">
+            <figure>
+              <a
+                href="assets/results-screenshot-2.png"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="project-image"
+                  src="assets/results-screenshot-2.png"
+                  alt="State results table and candidate cards with vote totals"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                State-wise results and candidate statistics — actual project
+                screenshot. Select image to enlarge.
+              </figcaption>
+            </figure>
+            <figure>
+              <a
+                href="assets/results-screenshot-3.png"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="project-image"
+                  src="assets/results-screenshot-3.png"
+                  alt="Candidate comparisons and high and low winning margin tables"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                Constituency comparisons and winning margins — actual project
+                screenshot. Select image to enlarge.
+              </figcaption>
+            </figure>
+            <figure>
+              <a
+                href="assets/results-screenshot-4.png"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="project-image"
+                  src="assets/results-screenshot-4.png"
+                  alt="Madhya Pradesh constituency map, seat totals and vote-share charts"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                State-level election analysis — actual project screenshot.
+                Select image to enlarge.
+              </figcaption>
+            </figure>
+          </div>
+          <a href="https://github.com/pavansai3130/Results2024"
+            >Explore Results 2024 on GitHub</a
+          >
+        </article>
+        <article class="detail" id="face-synthesis">
+          <div class="section-kicker">02 · Undergraduate major project</div>
+          <h2>Face Image Synthesis Using CGAN</h2>
+          <div class="tags">
+            Python · Deep learning · Conditional GAN · MFCC
+          </div>
+          <figure>
+            <img
+              class="project-image"
+              src="assets/face-synthesis.svg"
+              alt="Speech waveform, conditional GAN and synthetic face illustration"
+              width="900"
+              height="330"
+            />
+            <figcaption>
+              Concept illustration — not an actual project screenshot.
+            </figcaption>
+          </figure>
+          <h3>Project overview</h3>
+          <p>
+            Our team explored whether a deep learning model could generate a
+            plausible facial image conditioned on a speech recording. The goal
+            was to study voice–face correlations, not to identify a person
+            reliably from their voice.
+          </p>
+          <h3>My contribution</h3>
+          <p>
+            I contributed to the team’s data collection and model training, as
+            described in my portfolio plan.
+          </p>
+          <h3>Technical workflow</h3>
+          <div class="workflow">
+            Speech recording → MFCC feature extraction → Conditional generator →
+            Synthetic face
+          </div>
+          <h3>Outcome and skills gained</h3>
+          <p>
+            We used VoxCeleb speech and face data and adversarial training with
+            a generator and discriminator. The project helped me understand
+            audio preprocessing, neural networks and generative modeling.
+            Generated faces are estimates, not verified portraits.
+          </p>
+          <a href="https://github.com/pavansai3130/Face_Synthesis"
+            >Explore Face Image Synthesis Using CGAN on GitHub</a
+          >
+        </article>
+        <article class="detail" id="translator">
+          <div class="section-kicker">03 · Undergraduate mini project</div>
+          <h2>Offline Language Translator Using Machine Learning</h2>
+          <div class="tags">Python · MarianMT · Vosk · Pyttsx3 · Tkinter</div>
+          <figure>
+            <img
+              class="project-image"
+              src="assets/translator.svg"
+              alt="Speech input, offline translation and spoken output illustration"
+              width="900"
+              height="330"
+            />
+            <figcaption>
+              Concept illustration — not an actual project screenshot.
+            </figcaption>
+          </figure>
+          <h3>Project overview</h3>
+          <p>
+            Our team developed an integrated translation application for
+            situations where internet connectivity is limited or unavailable.
+          </p>
+          <h3>My contribution</h3>
+          <p>
+            I worked as part of the team developing the offline translation
+            application. The project combined pretrained models and a desktop
+            interface.
+          </p>
+          <h3>Technical workflow</h3>
+          <div class="workflow">
+            Text or English speech → Vosk (for speech) → MarianMT → Translated
+            text → Pyttsx3 audio
+          </div>
+          <h3>Outcome and skills gained</h3>
+          <p>
+            The application supports English-to-Spanish and English-to-French
+            translation using locally stored models. It integrates voice input,
+            text translation and spoken output in a Tkinter interface. This
+            project strengthened my understanding of integrating machine
+            learning components into a practical application.
+          </p>
+          <a href="mailto:pavansai071@gmail.com?subject=Offline%20Translator"
+            >Contact me about the translator project</a
+          >
+        </article>
+        <p><a href="index.html">← Back to homepage</a></p>
+      </div>
+    </main>
+    <footer>© 2026 Megha Pavan Sai Yeeli</footer>
+    <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector("#nav-links");
+
+    function setMenu(isOpen) {
+        navLinks.classList.toggle("active", isOpen);
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    }
+
+    menuToggle.addEventListener("click", function () {
+        setMenu(!navLinks.classList.contains("active"));
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            setMenu(false);
+        });
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" &&
+            navLinks.classList.contains("active")) {
+            setMenu(false);
+            menuToggle.focus();
+        }
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 800) {
+            setMenu(false);
+        }
+    });
+</script>
+  </body>
+</html>

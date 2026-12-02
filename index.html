@@ -454,22 +454,96 @@
                 animation: none !important;
             }
         }
+        /* Mobile hamburger menu */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--navy);
+    font-size: 30px;
+    cursor: pointer;
+    width: 44px;
+    height: 44px;
+    line-height: 1;
+}
+
+.menu-toggle:focus-visible {
+    outline: 3px solid var(--blue);
+    border-radius: 5px;
+}
+
+@media (max-width: 800px) {
+
+    header nav {
+        position: relative;
+        height: 65px;
+        padding: 0 24px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header .links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 0;
+        padding: 10px 24px;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 8px 20px #00000015;
+    }
+
+    header .links.active {
+        display: flex;
+    }
+
+    header .links a {
+        padding: 14px 0;
+        font-size: 16px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    header .links a:last-child {
+        border-bottom: none;
+    }
+}
+
     </style>
 </head>
 
 <body>
 
     <header>
-        <nav class="wrap">
-            <div class="links">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="projects.html">Projects</a>
-                <a href="#experience">Experience</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
+    <nav class="wrap">
+
+        <button
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+            ☰
+        </button>
+
+        <div class="links" id="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+</header>
 
     <main>
 
@@ -958,6 +1032,47 @@
     <footer>
         © 2026 Megha Pavan Sai Yeeli · Built with care
     </footer>
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector("#nav-links");
+
+    function setMenu(isOpen) {
+        navLinks.classList.toggle("active", isOpen);
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    }
+
+    menuToggle.addEventListener("click", function () {
+        setMenu(!navLinks.classList.contains("active"));
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            setMenu(false);
+        });
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" &&
+            navLinks.classList.contains("active")) {
+            setMenu(false);
+            menuToggle.focus();
+        }
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 800) {
+            setMenu(false);
+        }
+    });
+</script>
 
 </body>
 
