@@ -6,15 +6,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
-    <title>Megha Pavan Sai Yeeli | Software Engineering & Machine Learning</title>
+    <title>Megha Pavan Sai Yeeli | Artificial Intelligence & Machine Learning</title>
 
-    <meta name="description" content="Portfolio of Megha Pavan Sai Yeeli, Oregon State University computer science graduate student. Explore React, machine learning and AI projects.">
+    <meta name="description" content="Portfolio of Megha Pavan Sai Yeeli, Oregon State University computer science graduate student. Explore my AI/ML projects and interests in data engineering.">
 
     <meta name="theme-color" content="#0b1730">
 
     <meta property="og:title" content="Megha Pavan Sai Yeeli | Portfolio">
 
-    <meta property="og:description" content="Software engineering and machine learning projects, experience and technical skills.">
+    <meta property="og:description" content="AI/ML projects, experience and technical skills.">
 
     <style>
         :root {
@@ -518,7 +518,18 @@
     }
 }
 
-    </style>
+        .stat strong { overflow-wrap: anywhere; }
+        .about-grid { align-items: center; }
+        .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+        .skill-group { background: white; border: 1px solid var(--line); border-radius: 13px; padding: 24px; }
+        .skill-group h3 { color: var(--navy); font-size: 17px; margin: 0 0 16px; }
+        .skill-group h3 svg { width: 24px; height: 24px; vertical-align: middle; margin-right: 10px; color: var(--blue); }
+        @media (max-width: 600px) { .skills-grid { grid-template-columns: 1fr; } }
+    .project-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:12px 0; }
+        .project-metrics > div { background:var(--bg); border:1px solid var(--line); border-radius:9px; padding:12px; }
+        .project-metrics strong { display:block; color:var(--blue); font-size:22px; }
+        .project-metrics span { display:block; color:#526078; font-size:12px; line-height:1.4; }
+        </style>
 </head>
 
 <body>
@@ -557,8 +568,8 @@
                 <h1>Hi, I'm <span>Megha Pavan Sai Yeeli.</span></h1>
 
                 <p>
-                    I enjoy building useful software and exploring how artificial
-                    intelligence and machine learning can solve real-world problems.
+                    I am interested in artificial intelligence and machine learning, exploring how
+                    data and intelligent applications can solve real-world problems.
                 </p>
 
                 <div class="actions">
@@ -600,7 +611,7 @@
                     </h2>
 
                     <p>
-                        I am a computer science graduate student currently pursuing my Master of Engineering at Oregon State University. I enjoy programming, solving technical problems, and exploring how software engineering and artificial intelligence can address real-world challenges.
+                        I am a computer science graduate student currently pursuing my Master of Engineering at Oregon State University. I enjoy programming, solving technical problems, and exploring how data engineering and artificial intelligence can address real-world challenges.
                     </p>
 
                     <p>
@@ -608,7 +619,7 @@
                     </p>
 
                     <p>
-                        My ambition is to become a Machine Learning Engineer and develop intelligent, reliable, and user-friendly solutions. I am particularly interested in deep learning and the integration of machine learning models into software applications. I look forward to expanding my technical knowledge through continuous learning and practical experience.
+                        My career goal is to become a Machine Learning Engineer and develop reliable, intelligent applications. I am particularly interested in deep learning and how machine learning models can turn data into useful insights. I also want to explore data engineering and reliable data pipelines. I look forward to developing these skills through continuous learning and practical experience.
                     </p>
 
                 </div>
@@ -658,20 +669,40 @@
                     and professional projects.
                 </p>
 
-                <div class="chips">
-
-                    <span class="chip">Python</span>
-                    <span class="chip">Java</span>
-                    <span class="chip">C++</span>
-                    <span class="chip">JavaScript</span>
-                    <span class="chip">React.js</span>
-                    <span class="chip">HTML & CSS</span>
-                    <span class="chip">TensorFlow</span>
-                    <span class="chip">PyTorch</span>
-                    <span class="chip">Scikit-learn</span>
-                    <span class="chip">SQL</span>
-                    <span class="chip">Git & GitHub</span>
-
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>Programming Languages</h3>
+                        <div class="chips">
+                            <span class="chip">Python</span>
+                            <span class="chip">Java</span>
+                            <span class="chip">C++</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="4" r="2"/><circle cx="20" cy="4" r="2"/><circle cx="4" cy="20" r="2"/><circle cx="20" cy="20" r="2"/><path d="m6 6 4 4m8-4-4 4m-8 8 4-4m8 4-4-4"/></svg>AI &amp; Machine Learning</h3>
+                        <div class="chips">
+                            <span class="chip">TensorFlow</span>
+                            <span class="chip">PyTorch</span>
+                            <span class="chip">Scikit-learn</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>Web Development</h3>
+                        <div class="chips">
+                            <span class="chip">React.js</span>
+                            <span class="chip">HTML</span>
+                            <span class="chip">CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0"/></svg>Databases &amp; Developer Tools</h3>
+                        <div class="chips">
+                            <span class="chip">SQL</span>
+                            <span class="chip">Git</span>
+                            <span class="chip">GitHub</span>
+                        </div>
+                    </div>
                 </div>
 
             </div>
@@ -728,6 +759,11 @@
                                 543 constituencies, making complex election data easier to
                                 explore and understand.
                             </p>
+
+                            <div class="project-metrics" aria-label="Project scope">
+                                <div><strong>28</strong><span>States covered</span></div>
+                                <div><strong>543</strong><span>Constituencies</span></div>
+                            </div>
 
                             <div class="tags">
                                 React.js · HTML · CSS · Data visualization
@@ -821,6 +857,11 @@
                                 training, gaining practical experience in audio
                                 preprocessing, neural networks, and generative AI.
                             </p>
+
+                            <div class="project-metrics" aria-label="Project scope">
+                                <div><strong>2</strong><span>Adversarial networks</span></div>
+                                <div><strong>1</strong><span>Speech input modality</span></div>
+                            </div>
 
                             <div class="tags">
                                 Deep Learning · CGAN · MFCC
@@ -924,6 +965,11 @@
                                 application.
                             </p>
 
+                            <div class="project-metrics" aria-label="Project scope">
+                                <div><strong>2</strong><span>Translation directions</span></div>
+                                <div><strong>3</strong><span>Processing components</span></div>
+                            </div>
+
                             <div class="tags">
                                 Python · MarianMT · Vosk · Pyttsx3
                             </div>
@@ -1003,8 +1049,8 @@
                 </h2>
 
                 <p>
-                    I'm interested in opportunities in machine learning
-                    and software engineering.
+                    I'm interested in opportunities in artificial intelligence
+                    and machine learning.
                 </p>
 
                 <div class="actions">
