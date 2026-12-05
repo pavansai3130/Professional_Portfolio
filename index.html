@@ -529,7 +529,56 @@
         .project-metrics > div { background:var(--bg); border:1px solid var(--line); border-radius:9px; padding:12px; }
         .project-metrics strong { display:block; color:var(--blue); font-size:22px; }
         .project-metrics span { display:block; color:#526078; font-size:12px; line-height:1.4; }
-        </style>
+        
+        .about-code { grid-column: 1 / -1; background: var(--navy); color: #e2e8f2; border-radius: 13px; padding: 16px 18px; min-width: 0; }
+        .about-code-header { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid #ffffff25; padding-bottom: 10px; }
+        .about-code-header i { width: 9px; height: 9px; border-radius: 50%; background: #ff716b; }
+        .about-code-header i:nth-child(2) { background: #f5c451; }
+        .about-code-header i:nth-child(3) { background: #5ac59b; }
+        .about-code-header span { margin-left: auto; font: 12px monospace; color: #c5d1e7; }
+        .about-code pre { margin: 12px 0 0; font: 13px/1.8 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .about-code .keyword { color: #95b8ff; }
+        .about-code .string { color: #a8e6cf; }
+        .about-code pre { animation: code-appear .7s ease-out both; }
+        @keyframes code-appear { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    
+/* Compact layout refinement */
+.wrap { max-width: 1200px; }
+section { padding: 50px 0; }
+.section-title { margin: 6px 0 12px; }
+.section-intro { margin-bottom: 20px; }
+.actions { margin-top: 20px; gap: 10px; }
+footer { padding: 18px 0; }
+@media (max-width: 800px) { section { padding: 40px 0; } }
+@media (max-width: 520px) { .wrap { padding-left: 16px; padding-right: 16px; } section { padding: 34px 0; } }
+
+.hero { padding: 85px 0 80px; }
+.about-grid { grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: 32px; align-items: start; }
+.about p { margin: 12px 0; }
+.stats { gap: 10px; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.stat { padding: 15px 16px; }
+.about-code { padding: 12px 15px; }
+.about-code pre { line-height: 1.65; margin-top: 8px; }
+.skills-grid { gap: 14px; }
+.skill-group { padding: 18px; }
+.skill-group h3 { margin-bottom: 12px; }
+.chips { gap: 7px; }
+.chip { padding: 6px 10px; }
+.project-grid { gap: 18px; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.project-body { padding: 18px; }
+.project h3 { line-height: 1.3; margin-bottom: 6px; }
+.project p { margin: 6px 0 10px; flex: 0 0 auto; }
+.project-metrics { margin: auto 0 8px; padding-top: 4px; gap: 8px; }
+.project-metrics > div { padding: 9px; }
+.tags { margin: 8px 0; }
+.secondary-link { margin: 4px 0 0; }
+.experience-card { padding: 6px 0 6px 18px; }
+.experience-card p { margin: 8px 0 0; }
+.contact { padding: 42px 0; }
+@media (max-width: 800px) { .hero { padding: 58px 0; } .about-grid,.project-grid { grid-template-columns: 1fr; gap: 18px; } .project-metrics { margin-top: 8px; } .contact { padding: 36px 0; } }
+
+</style>
 </head>
 
 <body>
@@ -568,8 +617,8 @@
                 <h1>Hi, I'm <span>Megha Pavan Sai Yeeli.</span></h1>
 
                 <p>
-                    I am interested in artificial intelligence and machine learning, exploring how
-                    data and intelligent applications can solve real-world problems.
+                    I enjoy building useful software and exploring how artificial
+                    intelligence and machine learning can solve real-world problems.
                 </p>
 
                 <div class="actions">
@@ -611,7 +660,7 @@
                     </h2>
 
                     <p>
-                        I am a computer science graduate student currently pursuing my Master of Engineering at Oregon State University. I enjoy programming, solving technical problems, and exploring how data engineering and artificial intelligence can address real-world challenges.
+                        I am a coding enthusiast currently pursuing my Master of Engineering in Computer Science at Oregon State University. I enjoy programming, solving technical problems, and exploring how data engineering and artificial intelligence can address real-world challenges.
                     </p>
 
                     <p>
@@ -644,6 +693,15 @@
                     <div class="stat">
                         <strong>OSU</strong>
                         <small>MEng Computer Science</small>
+                    </div>
+
+                    <div class="about-code" aria-label="A little about me in Python">
+                        <div class="about-code-header"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><span>about_me.py</span></div>
+                        <pre><code><span class="keyword">class</span> Developer:
+    passion = <span class="string">"Coding"</span>
+    focus = <span class="string">"AI &amp; ML"</span>
+    mindset = <span class="string">"Always learning"</span>
+    goal = <span class="string">"Build something meaningful"</span></code></pre>
                     </div>
 
                 </div>
